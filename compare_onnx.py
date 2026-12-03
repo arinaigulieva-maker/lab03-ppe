@@ -1,8 +1,8 @@
 from ultralytics import YOLO
 import time, numpy as np, os
 
-pt = YOLO("runs/ppe/e1-opora/weights/best.pt")
-onnx = YOLO("runs/ppe/e1-opora/weights/best.onnx")
+pt = YOLO("runs/detect/runs/ppe/e2-imgsz800-2/weights/best.pt")
+onnx = YOLO("runs/detect/runs/ppe/e2-imgsz800-2/weights/best.onnx")
 
 test_dir = "dataset/test/images"
 img = os.path.join(test_dir, os.listdir(test_dir)[0])
