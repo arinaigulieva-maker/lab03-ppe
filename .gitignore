@@ -1,0 +1,14 @@
+# датасет (тяжёлый, восстанавливается скриптом download_ppe.py)
+dataset/
+dataset.zip
+
+# веса модели
+*.pt
+*.onnx
+
+# кэш и системный мусор
+__pycache__/
+*.pyc
+runs/**/cache/
+runs/**/labels_cache/
+.ipynb_checkpoints/
